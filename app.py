@@ -2,7 +2,7 @@ import streamlit as st
 import math
 import pandas as pd
 
-# --- FUNGSI HAVERSINE (Tetap sama) ---
+# --- FUNGSI HAVERSINE 
 def haversine(lat1, lon1, lat2, lon2):
     R = 6371.0 
     dlat = math.radians(lat2 - lat1)
@@ -41,7 +41,7 @@ def main():
             step=0.1
         )
         
-        # Rumus Laska (Sesuai script aslimu)
+        # Rumus Laska 
         if sp < 60:
             dist = (sp/60) * 1000 
         else:
@@ -123,4 +123,5 @@ def main():
             st.info("Titik Merah = Prediksi Gempa | Titik Biru = Stasiun Pengamat")
 
 if __name__ == "__main__":
+
     main()
